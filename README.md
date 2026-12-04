@@ -18,3 +18,6 @@ Motion design skill untuk **Antigravity IDE / AI Coding Agents** guna membuat vi
 1. Salin folder `skills/remotion-lyric-code` ke direktori `.agents/skills/` di proyek Remotion kamu.
 2. Kirim file audio ke folder `public/audio/` atau beri tahu lokasinya ke agen, lalu tulis prompt singkat:
    > *"Buatkan video lirik koding dari lagu ini, judulnya [Judul Lagu]."*
+3. pilihkan arketipe, palet, dan mikro-interaksi yang paling pas sama mood lagunya.
+4. Pakai arketipe Git Diff, palet Arctic Monochrome + Single Accent, metafora try/catch, dan aktifkan Rack Focus + Ghost Autocomplete.
+5. dengan gaya Warm Paper Editorial dan outro Macro-to-Poem Pull-Out.
